@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Azure Blob Storage</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Azure Blob Storage</h1>
+
+        <p>
+            Prática 01 - Upload, Listagem e Download
+        </p>
+
+        <section>
+
+            <h2>Enviar imagem</h2>
+
+            <input
+                type="file"
+                id="imagem"
+                accept="image/*"
+            >
+
+            <button onclick="uploadImagem()">
+                Enviar para Azure
+            </button>
+
+            <p id="mensagem"></p>
+
+        </section>
+
+        <section>
+
+            <h2>Arquivos no Azure</h2>
+
+            <button onclick="listarArquivos()">
+                Atualizar lista
+            </button>
+
+            <div id="arquivos"></div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
